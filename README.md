@@ -1,10 +1,16 @@
 # atlas-050-oxo-synth2
 
-Synth1 recreation (macOS/Windows/Linux/iPad, VST3/AU)
+**Unison edge** · Thicken a saw lead with a detuned oscillator bank.
+
+![Atlas 050 Unison edge CLAP editor with Swarm, Pulse, Spread and Envelope controls](docs/screenshot.png)
+
+[More in Bass and leads](https://github.com/offlineartisan/gedk-atlas#bass-and-leads) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [chab/oxo_synth2](https://github.com/chab/oxo_synth2) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Synth1 recreation (macOS/Windows/Linux/iPad, VST3/AU)
 
 ## Download (Linux & macOS CLAP)
 
