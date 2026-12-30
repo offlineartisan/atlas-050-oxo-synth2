@@ -1,6 +1,6 @@
 [package]
 name = "atlas-050-oxo-synth2"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Synth1 recreation (macOS/Windows/Linux/iPad, VST3/AU)"
